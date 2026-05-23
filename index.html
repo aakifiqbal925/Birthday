@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>💖 Happy Birthday Meri Pyaari Biwii Jaan Jii 💖</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;700;900&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:#04010b;
+    overflow-x:hidden;
+    color:white;
+}
+
+/* ============================= */
+/* BACKGROUND */
+/* ============================= */
+
+.bg{
+    position:fixed;
+    width:100%;
+    height:100%;
+    background:
+    radial-gradient(circle at top left,#ff008044 0%,transparent 30%),
+    radial-gradient(circle at bottom right,#6a00ff44 0%,transparent 30%),
+    radial-gradient(circle at center,#00ffee22 0%,transparent 40%);
+    z-index:-10;
+}
+
+#stars{
+    position:fixed;
+    width:100%;
+    height:100%;
+    overflow:hidden;
+    z-index:-9;
+}
+
+.star{
+    position:absolute;
+    width:2px;
+    height:2px;
+    background:white;
+    border-radius:50%;
+    animation:twinkle linear infinite;
+}
+
+@keyframes twinkle{
+    0%,100%{
+        opacity:0.2;
+    }
+    50%{
+        opacity:1;
+    }
+}
+
+/* ============================= */
+/* NAVBAR */
+/* ============================= */
+
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    padding:20px 8%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:rgba(0,0,0,0.3);
+    backdrop-filter:blur(10px);
+    z-index:999;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:900;
+    color:#ff9de6;
+}
+
+nav ul{
+    display:flex;
+    gap:30px;
+    list-style:none;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+    transition:0.3s;
+}
+
+nav ul li a:hover{
+    color:#ff9de6;
+}
+
+/* ============================= */
+/* HERO */
+/* ============================= */
+
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    padding:120px 20px;
+}
+
+.hero h1{
+    font-size:100px;
+    font-weight:900;
+    background:linear-gradient(45deg,#ff0080,#ffcc00,#00ffee,#ff0080);
+    background-size:400%;
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    animation:gradientMove 8s linear infinite;
+}
+
+@keyframes gradientMove{
+    0%{
+        background-position:0%;
+    }
+    100%{
+        background-position:400%;
+    }
+}
+
+.hero h2{
+    margin-top:20px;
+    font-size:42px;
+    color:#ffd6f6;
+}
+
+.hero p{
+    margin-top:30px;
+    max-width:900px;
+    line-height:2.1;
+    font-size:24px;
+    color:#f3f3f3;
+}
+
+.btn{
+    margin-top:45px;
+    padding:18px 55px;
+    border:none;
+    border-radius:60px;
+    background:linear-gradient(45deg,#ff0080,#6a00ff);
+    color:white;
+    font-size:20px;
+    font-weight:700;
+    cursor:pointer;
+    transition:0.4s;
+    box-shadow:0 0 30px rgba(255,0,128,0.4);
+}
+
+.btn:hover{
+    transform:scale(1.08);
+    box-shadow:0 0 60px #ff0080;
+}
+
+/* ============================= */
+/* SECTION */
+/* ============================= */
+
+.section{
+    padding:120px 10%;
+}
+
+.section-title{
+    text-align:center;
+    font-size:70px;
+    margin-bottom:70px;
+    color:#ffb3e6;
+}
+
+.card{
+    margin-bottom:60px;
+    padding:50px;
+    border-radius:35px;
+    background:rgba(255,255,255,0.06);
+    backdrop-filter:blur(12px);
+    border:1px solid rgba(255,255,255,0.1);
+    box-shadow:0 0 50px rgba(255,255,255,0.05);
+    transition:0.5s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 0 70px rgba(255,0,128,0.25);
+}
+
+.card h1{
+    font-size:50px;
+    margin-bottom:25px;
+    color:#ff9de6;
+}
+
+.card p{
+    font-size:22px;
+    line-height:2.2;
+    color:#f5f5f5;
+}
+
+/* ============================= */
+/* TIMELINE */
+/* ============================= */
+
+.timeline{
+    position:relative;
+    margin-top:100px;
+}
+
+.timeline::before{
+    content:'';
+    position:absolute;
+    left:50%;
+    width:4px;
+    height:100%;
+    background:#ff0080;
+}
+
+.timeline-item{
+    width:50%;
+    padding:40px;
+    position:relative;
+}
+
+.timeline-item:nth-child(odd){
+    left:0;
+    text-align:right;
+}
+
+.timeline-item:nth-child(even){
+    left:50%;
+}
+
+.timeline-content{
+    background:rgba(255,255,255,0.06);
+    padding:35px;
+    border-radius:25px;
+    border:1px solid rgba(255,255,255,0.1);
+}
+
+.timeline-content h2{
+    margin-bottom:15px;
+    color:#ff9de6;
+}
+
+.timeline-content p{
+    line-height:2;
+}
+
+/* ============================= */
+/* FINAL */
+/* ============================= */
+
+.final{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    padding:50px;
+}
+
+.final h1{
+    font-size:110px;
+    color:#ffb3e6;
+    text-shadow:0 0 40px #ff0080;
+}
+
+.final p{
+    margin-top:30px;
+    max-width:1100px;
+    line-height:2.3;
+    font-size:26px;
+}
+
+.ice{
+    margin-top:40px;
+    font-size:70px;
+    animation:bounce 2s infinite;
+}
+
+@keyframes bounce{
+    0%,100%{
+        transform:translateY(0);
+    }
+    50%{
+        transform:translateY(-20px);
+    }
+}
+
+/* ============================= */
+/* HEARTS */
+/* ============================= */
+
+.heart{
+    position:fixed;
+    bottom:-20px;
+    color:#ff4da6;
+    animation:fly linear infinite;
+    z-index:-1;
+}
+
+@keyframes fly{
+    0%{
+        transform:translateY(0) scale(0);
+        opacity:0;
+    }
+    10%{
+        opacity:1;
+    }
+    100%{
+        transform:translateY(-120vh) scale(1.5);
+        opacity:0;
+    }
+}
+
+/* ============================= */
+/* FOOTER */
+/* ============================= */
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:#0b0517;
+    color:#aaa;
+    font-size:15px;
+}
+
+/* ============================= */
+/* RESPONSIVE */
+/* ============================= */
+
+@media(max-width:900px){
+
+.hero h1{
+    font-size:55px;
+}
+
+.hero h2{
+    font-size:28px;
+}
+
+.hero p{
+    font-size:18px;
+}
+
+.section-title{
+    font-size:45px;
+}
+
+.card h1{
+    font-size:32px;
+}
+
+.card p{
+    font-size:18px;
+}
+
+.timeline::before{
+    left:0;
+}
+
+.timeline-item{
+    width:100%;
+    left:0 !important;
+    text-align:left !important;
+    padding-left:40px;
+}
+
+.final h1{
+    font-size:55px;
+}
+
+.final p{
+    font-size:18px;
+}
+
+}
+
+/* ============================= */
+/* EXTRA MASSIVE EFFECTS */
+/* ============================= */
+
+.glow{
+    animation:glow 2s infinite alternate;
+}
+
+@keyframes glow{
+    from{
+        text-shadow:0 0 10px #ff0080;
+    }
+    to{
+        text-shadow:0 0 35px #ffcc00;
+    }
+}
+
+.typewriter{
+    overflow:hidden;
+    border-right:.15em solid pink;
+    white-space:nowrap;
+    margin:auto;
+    animation:
+    typing 7s steps(40,end),
+    blink .8s infinite;
+}
+
+@keyframes typing{
+    from{
+        width:0;
+    }
+    to{
+        width:100%;
+    }
+}
+
+@keyframes blink{
+    50%{
+        border-color:transparent;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="bg"></div>
+
+<div id="stars"></div>
+
+<nav>
+
+<div class="logo">
+💖 Biwii Jaan Jii
+</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#love">Love</a></li>
+<li><a href="#timeline">Memories</a></li>
+<li><a href="#final">Forever</a></li>
+</ul>
+
+</nav>
+
+<!-- HERO -->
+
+<section class="hero" id="home">
+
+<h1 class="glow">
+🎂 HAPPY BIRTHDAY 🎂
+</h1>
+
+<h2 class="typewriter">
+To My Pyaari Biwii Jaan Jii 💖
+</h2>
+
+<p>
+
+Ywwrrr 😭💖  
+Aaj ka din duniya ka sabse beautiful din hai 🌍✨  
+Kyuki aaj ke din meri life ka sabse precious insan iss duniya mein aaya tha 💞
+
+</p>
+
+<button class="btn" onclick="blastLove()">
+Click Here Jaan Jii 💌
+</button>
+
+</section>
+
+<!-- LOVE SECTION -->
+
+<section class="section" id="love">
+
+<h1 class="section-title">
+💖 Why You Are Special 💖
+</h1>
+
+<div class="card">
+<h1>🌸 Tum Meri Duniya Ho</h1>
+<p>
+
+Tum sirf ek insan nahi ho...
+tum meri happiness ho 😊  
+tum meri peace ho 🌸  
+tum meri safe place ho 💞  
+aur tum meri poori duniya ho 🌍❤️
+
+</p>
+</div>
+
+<div class="card">
+<h1>😭 Tumhara “Ywwrrr”</h1>
+<p>
+
+Sach bolu...? 🥺  
+Jab tum “ywwrrr 😭💖” bolti ho na...
+toh dil literally melt ho jata hai 🫠💘
+
+</p>
+</div>
+
+<div class="card">
+<h1>🍦 Ice Cream Queen</h1>
+<p>
+
+Tumhari favourite ice cream ki tarah tum bhi duniya ki sabse sweet insan ho 🍨✨
+
+Vanilla se zyada soft 💖  
+Chocolate se zyada addictive 🍫  
+Aur strawberry se zyada cute 🍓😭
+
+</p>
+</div>
+
+<div class="card">
+<h1>🌙 Tumhari Smile</h1>
+<p>
+
+Tumhari smile itni beautiful hai ki chand bhi jealous ho jaaye 🌙✨
+
+Aur tumhari aankhon ki shine...
+stars ko bhi competition de sakti hai ⭐💞
+
+</p>
+</div>
+
+<div class="card">
+<h1>🫀 Promise</h1>
+<p>
+
+Har mood swing 😭  
+Har cute fight 😤  
+Har late night call 🌙  
+Har “khana kha liya?” 🍜  
+Har “so jao ab” 😴
+
+Main sirf tumhara hi rahunga 💖
+
+</p>
+</div>
+
+</section>
+
+<!-- TIMELINE -->
+
+<section class="section" id="timeline">
+
+<h1 class="section-title">
+✨ Our Cute Timeline ✨
+</h1>
+
+<div class="timeline">
+
+<div class="timeline-item">
+<div class="timeline-content">
+<h2>💌 First Feeling</h2>
+<p>
+Jab pehli baar tumse baat hui thi...
+tabhi laga tha ki tum normal nahi ho 😭💖
+</p>
+</div>
+</div>
+
+<div class="timeline-item">
+<div class="timeline-content">
+<h2>🌸 Cute Moments</h2>
+<p>
+Har random baat...
+har small memory...
+sab priceless lagti hai 💞
+</p>
+</div>
+</div>
+
+<div class="timeline-item">
+<div class="timeline-content">
+<h2>🍦 Ice Cream Talks</h2>
+<p>
+Tum aur tumhari favourite ice cream 😭🍦💖
+best combo ever ✨
+</p>
+</div>
+</div>
+
+<div class="timeline-item">
+<div class="timeline-content">
+<h2>🌙 Late Night Vibes</h2>
+<p>
+Late night talks + tumhari voice = safest feeling 🥺💞
+</p>
+</div>
+</div>
+
+<div class="timeline-item">
+<div class="timeline-content">
+<h2>💖 Forever</h2>
+<p>
+Aur ab...
+main sirf itna chahta hoon ki tum hamesha meri life mein raho 🌍❤️
+</p>
+</div>
+</div>
+
+</div>
+
+</section>
+
+<!-- FINAL -->
+
+<section class="final" id="final">
+
+<h1>
+I LOVE YOU 💖
+</h1>
+
+<p>
+
+Happy Birthday Meri Pyaari Biwii Jaan Jii 🥺💞
+
+Cake tumhara 🎂  
+Gift tumhara 🎁  
+Ice Cream tumhari 🍦  
+Lekin dil mera sirf tumhara ❤️
+
+Ywwrrr 😭💖
+
+</p>
+
+<div class="ice">
+🍦 🍨 🍦 🍨 🍦
+</div>
+
+</section>
+
+<footer>
+Made With Endless Love For My Pyaari Biwii Jaan Jii 💖
+</footer>
+
+<script>
+
+/* ============================= */
+/* STARS */
+/* ============================= */
+
+for(let i=0;i<500;i++){
+
+    let star=document.createElement("div");
+
+    star.classList.add("star");
+
+    star.style.left=Math.random()*100+"vw";
+
+    star.style.top=Math.random()*100+"vh";
+
+    star.style.animationDuration=(Math.random()*5+2)+"s";
+
+    document.getElementById("stars").appendChild(star);
+}
+
+/* ============================= */
+/* HEART BLAST */
+/* ============================= */
+
+function blastLove(){
+
+    for(let i=0;i<500;i++){
+
+        let heart=document.createElement("div");
+
+        heart.classList.add("heart");
+
+        heart.innerHTML="💖";
+
+        heart.style.left=Math.random()*100+"vw";
+
+        heart.style.fontSize=(Math.random()*40+15)+"px";
+
+        heart.style.animationDuration=(Math.random()*6+4)+"s";
+
+        document.body.appendChild(heart);
+
+        setTimeout(()=>{
+            heart.remove();
+        },10000);
+
+    }
+
+    alert("I LOVE YOU MERI PYAARI BIWII JAAN JII 😭💖");
+}
+
+/* ============================= */
+/* AUTO FLOAT HEARTS */
+/* ============================= */
+
+setInterval(()=>{
+
+    let heart=document.createElement("div");
+
+    heart.classList.add("heart");
+
+    heart.innerHTML="💗";
+
+    heart.style.left=Math.random()*100+"vw";
+
+    heart.style.fontSize=(Math.random()*30+10)+"px";
+
+    heart.style.animationDuration=(Math.random()*5+5)+"s";
+
+    document.body.appendChild(heart);
+
+    setTimeout(()=>{
+        heart.remove();
+    },10000);
+
+},300);
+
+/* ============================= */
+/* TITLE ANIMATION */
+/* ============================= */
+
+const title=document.title;
+
+let index=0;
+
+setInterval(()=>{
+
+document.title=
+title.substring(index)+title.substring(0,index);
+
+index++;
+
+if(index>title.length){
+    index=0;
+}
+
+},250);
+
+</script>
+
+</body>
+</html>
